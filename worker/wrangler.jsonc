@@ -1,0 +1,14 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "spotify-now-playing",
+	"main": "src/index.js",
+	"compatibility_date": "2026-12-16",
+	"workers_dev": true,
+	"kv_namespaces": [
+		{
+			"binding": "NOW_PLAYING",
+			"id": "4918ca1471d6499dbc9a203994f10ef5",
+			"remote": true
+		}
+	]
+}
